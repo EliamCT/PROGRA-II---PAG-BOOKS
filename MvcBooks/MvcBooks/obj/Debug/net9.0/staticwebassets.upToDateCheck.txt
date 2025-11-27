@@ -1,3 +1,7 @@
+wwwroot\covers\1d1abe0f-fbbf-4f76-b693-e6ef51eb2c1f.jpg
+wwwroot\covers\3b226021-60ee-4d83-a001-a10723263bff.jpg
+wwwroot\covers\69aa336b-ccae-4a47-95c0-26ee0d39c48a.jpg
+wwwroot\covers\a7e17593-2d6b-4736-9b93-5de42c4fae2f.jpg
 wwwroot\css\site.css
 wwwroot\favicon.ico
 wwwroot\js\site.js
@@ -61,7 +65,6 @@ wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
-wwwroot\covers\a7e17593-2d6b-4736-9b93-5de42c4fae2f.jpg
 C:\Users\eliam\Desktop\PROGRA-II---PAG-BOOKS-main\MvcBooks\MvcBooks\wwwroot\lib\jquery\LICENSE.txt
 C:\Users\eliam\Desktop\PROGRA-II---PAG-BOOKS-main\MvcBooks\MvcBooks\wwwroot\lib\jquery\dist\jquery.slim.min.map
 C:\Users\eliam\Desktop\PROGRA-II---PAG-BOOKS-main\MvcBooks\MvcBooks\wwwroot\lib\jquery\dist\jquery.slim.min.js

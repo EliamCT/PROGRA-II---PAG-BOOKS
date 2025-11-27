@@ -36,6 +36,7 @@ namespace MvcBooks.Models
 
         [Display(Name = "Portada")]
         public string? CoverImage { get; set; }
+
     }
 }
 

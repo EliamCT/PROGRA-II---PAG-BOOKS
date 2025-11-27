@@ -2,6 +2,9 @@
 
 @{
     ViewData["Title"] = "Gestión de Libros";
+
+    // FILTRO POR SI EL CONTROLADOR NO LO HACE
+    var books = Model.Where(b => !b.IsDeleted);
 }
 
 <h1>Gestión de Libros</h1>
@@ -40,7 +43,8 @@
         </tr>
     </thead>
     <tbody>
-        @foreach (var item in Model)
+
+        @foreach (var item in books)
         {
             <tr>
                 <td>
@@ -79,6 +83,7 @@
                     {
                         <a asp-action="Borrow" asp-route-id="@item.Id"
                            class="btn btn-primary btn-sm ms-2">Prestar</a>
+
                     }
                     else
                     {
@@ -88,5 +93,7 @@
                 </td>
             </tr>
         }
+
     </tbody>
 </table>
+

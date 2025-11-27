@@ -14,11 +14,64 @@ namespace MvcBooks.Controllers
             _context = context;
         }
 
+        // PAPELERA ------------------------------------------------------
+        public async Task<IActionResult> Recycle()
+        {
+            var deletedBooks = await _context.Books
+                .Where(b => b.IsDeleted == true)
+                .ToListAsync();
+
+            return View(deletedBooks);
+        }
+
+        // RESTAURAR LIBRO ------------------------------------------------
+
+        [HttpPost]
+        public async Task<IActionResult> Restore(int id)
+        {
+            var book = await _context.Books.FindAsync(id);
+
+            if (book == null)
+                return NotFound();
+
+            book.IsDeleted = false;
+            book.DeletedAt = null;
+
+            await _context.SaveChangesAsync();
+
+            return RedirectToAction(nameof(Recycle));
+        }
+
+        // ELIMINAR DEF LIBRO ---------------------------------------------
+        [HttpPost]
+        public async Task<IActionResult> PermanentDelete(int id)
+        {
+            var book = await _context.Books.FindAsync(id);
+
+            if (book == null)
+            {
+                TempData["ErrorMessage"] = "El libro no existe.";
+                return RedirectToAction(nameof(Recycle));
+            }
+
+            _context.Books.Remove(book);
+            await _context.SaveChangesAsync();
+
+            TempData["SuccessMessage"] = "Libro eliminado permanentemente.";
+            return RedirectToAction(nameof(Recycle));
+        }
+
+
         // INDEX ----------------------------------------------------------
         public async Task<IActionResult> Index()
         {
-            return View(await _context.Books.ToListAsync());
+            var books = await _context.Books
+                .Where(b => !b.IsDeleted)   // FILTRO PARA NO MOSTRAR LOS BORRADOS
+                .ToListAsync();
+
+            return View(books);
         }
+
 
         // DETAILS --------------------------------------------------------
         public async Task<IActionResult> Details(int? id)
@@ -121,20 +174,28 @@ namespace MvcBooks.Controllers
             return View(book);
         }
 
-        // DELETE POST ----------------------------------------------------
+        // SOFT DELETE (ENVIAR A PAPELERA)
         [HttpPost, ActionName("Delete")]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> DeleteConfirmed(int id)
         {
             var book = await _context.Books.FindAsync(id);
-            if (book != null)
+
+            if (book == null)
             {
-                _context.Books.Remove(book);
+                TempData["ErrorMessage"] = "El libro no existe.";
+                return RedirectToAction(nameof(Index));
             }
 
+            book.IsDeleted = true;
+            book.DeletedAt = DateTime.Now;
+
             await _context.SaveChangesAsync();
+
+            TempData["SuccessMessage"] = "Libro enviado a la papelera.";
             return RedirectToAction(nameof(Index));
         }
+
 
         // BORRAR ---------------------------------------------------------
         public async Task<IActionResult> Borrow(int id)
@@ -177,5 +238,6 @@ namespace MvcBooks.Controllers
 
             return RedirectToAction(nameof(Index));
         }
+
     }
 }
