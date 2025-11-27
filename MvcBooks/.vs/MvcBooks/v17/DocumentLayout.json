@@ -11,12 +11,24 @@
       "RelativeMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|solutionrelative:mvcbooks\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|c:\\users\\eliam\\desktop\\progra-ii---pag-books-main\\mvcbooks\\mvcbooks\\data\\bookscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|solutionrelative:mvcbooks\\data\\bookscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|c:\\users\\eliam\\desktop\\progra-ii---pag-books-main\\mvcbooks\\mvcbooks\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|solutionrelative:mvcbooks\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Migrations\\20251127025330_AddIsAvailableToBook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MvcBooks\\Migrations\\20251127025330_AddIsAvailableToBook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|c:\\users\\eliam\\desktop\\progra-ii---pag-books-main\\mvcbooks\\mvcbooks\\views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|solutionrelative:mvcbooks\\views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|c:\\users\\eliam\\desktop\\progra-ii---pag-books-main\\mvcbooks\\mvcbooks\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|solutionrelative:mvcbooks\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Migrations\\20251127032823_AddBookCover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MvcBooks\\Migrations\\20251127032823_AddBookCover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|c:\\users\\eliam\\desktop\\progra-ii---pag-books-main\\mvcbooks\\mvcbooks\\migrations\\20251120053741_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -29,10 +41,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|c:\\users\\eliam\\desktop\\progra-ii---pag-books-main\\mvcbooks\\mvcbooks\\views\\books\\recycle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|solutionrelative:mvcbooks\\views\\books\\recycle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|c:\\users\\eliam\\desktop\\progra-ii---pag-books-main\\mvcbooks\\mvcbooks\\data\\bookscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|solutionrelative:mvcbooks\\data\\bookscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|c:\\users\\eliam\\desktop\\progra-ii---pag-books-main\\mvcbooks\\mvcbooks\\views\\books\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -59,12 +67,8 @@
       "RelativeMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|solutionrelative:mvcbooks\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|c:\\users\\eliam\\desktop\\progra-ii---pag-books-main\\mvcbooks\\mvcbooks\\views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|solutionrelative:mvcbooks\\views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|c:\\users\\eliam\\desktop\\progra-ii---pag-books-main\\mvcbooks\\mvcbooks\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|solutionrelative:mvcbooks\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|c:\\users\\eliam\\desktop\\progra-ii---pag-books-main\\mvcbooks\\mvcbooks\\migrations\\20251127025330_addisavailabletobook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D4D8607-D00D-464B-9ED7-E9E8F76D3602}|MvcBooks\\MvcBooks.csproj|solutionrelative:mvcbooks\\migrations\\20251127025330_addisavailabletobook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -74,50 +78,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20251127032823_AddBookCover.cs",
+              "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Migrations\\20251127032823_AddBookCover.cs",
+              "RelativeDocumentMoniker": "MvcBooks\\Migrations\\20251127032823_AddBookCover.cs",
+              "ToolTip": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Migrations\\20251127032823_AddBookCover.cs",
+              "RelativeToolTip": "MvcBooks\\Migrations\\20251127032823_AddBookCover.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T03:28:23.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "20251127025330_AddIsAvailableToBook.cs",
-              "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Migrations\\20251127025330_AddIsAvailableToBook.cs",
-              "RelativeDocumentMoniker": "MvcBooks\\Migrations\\20251127025330_AddIsAvailableToBook.cs",
-              "ToolTip": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Migrations\\20251127025330_AddIsAvailableToBook.cs",
-              "RelativeToolTip": "MvcBooks\\Migrations\\20251127025330_AddIsAvailableToBook.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-27T02:53:30.645Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "20251120071320_AddIsDeletedColumn.cs",
-              "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Migrations\\20251120071320_AddIsDeletedColumn.cs",
-              "RelativeDocumentMoniker": "MvcBooks\\Migrations\\20251120071320_AddIsDeletedColumn.cs",
-              "ToolTip": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Migrations\\20251120071320_AddIsDeletedColumn.cs",
-              "RelativeToolTip": "MvcBooks\\Migrations\\20251120071320_AddIsDeletedColumn.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-20T07:13:20.555Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Views\\Books\\Index.cshtml",
               "RelativeDocumentMoniker": "MvcBooks\\Views\\Books\\Index.cshtml",
               "ToolTip": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Views\\Books\\Index.cshtml",
               "RelativeToolTip": "MvcBooks\\Views\\Books\\Index.cshtml",
-              "ViewState": "AgIAADcAAAAAAAAAAAAuwFYAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADAAAABkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-20T05:44:33.004Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "20251120053741_InitialCreate.cs",
               "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Migrations\\20251120053741_InitialCreate.cs",
               "RelativeDocumentMoniker": "MvcBooks\\Migrations\\20251120053741_InitialCreate.cs",
@@ -125,8 +116,7 @@
               "RelativeToolTip": "MvcBooks\\Migrations\\20251120053741_InitialCreate.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-20T05:37:42.23Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-20T05:37:42.23Z"
             },
             {
               "$type": "Document",
@@ -136,14 +126,14 @@
               "RelativeDocumentMoniker": "MvcBooks\\Controllers\\BooksController.cs",
               "ToolTip": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Controllers\\BooksController.cs",
               "RelativeToolTip": "MvcBooks\\Controllers\\BooksController.cs",
-              "ViewState": "AgIAAAMBAAAAAAAAAAAQwBABAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAiwLUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-20T05:34:30.699Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "SeedData.cs",
               "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Data\\SeedData.cs",
               "RelativeDocumentMoniker": "MvcBooks\\Data\\SeedData.cs",
@@ -155,7 +145,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Views\\Books\\Delete.cshtml",
               "RelativeDocumentMoniker": "MvcBooks\\Views\\Books\\Delete.cshtml",
@@ -167,19 +157,83 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 4,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Views\\Books\\Edit.cshtml",
               "RelativeDocumentMoniker": "MvcBooks\\Views\\Books\\Edit.cshtml",
               "ToolTip": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Views\\Books\\Edit.cshtml",
               "RelativeToolTip": "MvcBooks\\Views\\Books\\Edit.cshtml",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAowCwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACsAAAAAAAAAAAAuwE0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-20T05:58:38.414Z"
+              "WhenOpened": "2025-11-20T05:58:38.414Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Views\\Books\\Create.cshtml",
+              "RelativeDocumentMoniker": "MvcBooks\\Views\\Books\\Create.cshtml",
+              "ToolTip": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Views\\Books\\Create.cshtml",
+              "RelativeToolTip": "MvcBooks\\Views\\Books\\Create.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAuwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T05:57:27.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Books.cs",
+              "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Models\\Books.cs",
+              "RelativeDocumentMoniker": "MvcBooks\\Models\\Books.cs",
+              "ToolTip": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Models\\Books.cs",
+              "RelativeToolTip": "MvcBooks\\Models\\Books.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA9wCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:16:38.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BooksContext.cs",
+              "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Data\\BooksContext.cs",
+              "RelativeDocumentMoniker": "MvcBooks\\Data\\BooksContext.cs",
+              "ToolTip": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Data\\BooksContext.cs",
+              "RelativeToolTip": "MvcBooks\\Data\\BooksContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:20:09.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251120071320_AddIsDeletedColumn.cs",
+              "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Migrations\\20251120071320_AddIsDeletedColumn.cs",
+              "RelativeDocumentMoniker": "MvcBooks\\Migrations\\20251120071320_AddIsDeletedColumn.cs",
+              "ToolTip": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Migrations\\20251120071320_AddIsDeletedColumn.cs",
+              "RelativeToolTip": "MvcBooks\\Migrations\\20251120071320_AddIsDeletedColumn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T07:13:20.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20251127025330_AddIsAvailableToBook.cs",
+              "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Migrations\\20251127025330_AddIsAvailableToBook.cs",
+              "RelativeDocumentMoniker": "MvcBooks\\Migrations\\20251127025330_AddIsAvailableToBook.cs",
+              "ToolTip": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Migrations\\20251127025330_AddIsAvailableToBook.cs",
+              "RelativeToolTip": "MvcBooks\\Migrations\\20251127025330_AddIsAvailableToBook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T02:53:30.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Program.cs",
               "RelativeDocumentMoniker": "MvcBooks\\Program.cs",
@@ -191,20 +245,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Books.cs",
-              "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Models\\Books.cs",
-              "RelativeDocumentMoniker": "MvcBooks\\Models\\Books.cs",
-              "ToolTip": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Models\\Books.cs",
-              "RelativeToolTip": "MvcBooks\\Models\\Books.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAowCYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-20T05:16:38.123Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\appsettings.json",
               "RelativeDocumentMoniker": "MvcBooks\\appsettings.json",
@@ -216,7 +257,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "MvcBooks\\Views\\Shared\\_Layout.cshtml",
@@ -228,7 +269,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "Recycle.cshtml",
               "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Views\\Books\\Recycle.cshtml",
               "RelativeDocumentMoniker": "MvcBooks\\Views\\Books\\Recycle.cshtml",
@@ -240,19 +281,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "BooksContext.cs",
-              "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Data\\BooksContext.cs",
-              "RelativeDocumentMoniker": "MvcBooks\\Data\\BooksContext.cs",
-              "ToolTip": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Data\\BooksContext.cs",
-              "RelativeToolTip": "MvcBooks\\Data\\BooksContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-20T05:20:09.52Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "Details.cshtml",
               "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Views\\Books\\Details.cshtml",
               "RelativeDocumentMoniker": "MvcBooks\\Views\\Books\\Details.cshtml",
@@ -261,18 +290,6 @@
               "ViewState": "AgIAAAoAAAAAAAAAAAAowB8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-20T05:51:01.743Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Views\\Books\\Create.cshtml",
-              "RelativeDocumentMoniker": "MvcBooks\\Views\\Books\\Create.cshtml",
-              "ToolTip": "C:\\Users\\eliam\\Desktop\\PROGRA-II---PAG-BOOKS-main\\MvcBooks\\MvcBooks\\Views\\Books\\Create.cshtml",
-              "RelativeToolTip": "MvcBooks\\Views\\Books\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-20T05:57:27.263Z"
             }
           ]
         }

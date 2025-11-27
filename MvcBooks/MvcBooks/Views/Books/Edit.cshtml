@@ -5,40 +5,74 @@
 }
 
 <h1>Editar Libro</h1>
+<hr />
 
-<form asp-action="Edit">
+<form asp-action="Edit" enctype="multipart/form-data">
     <input type="hidden" asp-for="Id" />
 
-    <div class="form-group">
-        <label asp-for="Title"></label>
-        <input asp-for="Title" class="form-control" />
+    <div class="row">
+
+        <div class="col-md-6">
+            <div class="form-group mb-3">
+                <label asp-for="Title" class="form-label"></label>
+                <input asp-for="Title" class="form-control" />
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Author" class="form-label"></label>
+                <input asp-for="Author" class="form-control" />
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Year" class="form-label"></label>
+                <input asp-for="Year" class="form-control" />
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Publisher" class="form-label"></label>
+                <input asp-for="Publisher" class="form-control" />
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="ISBN" class="form-label"></label>
+                <input asp-for="ISBN" class="form-control" />
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Genre" class="form-label"></label>
+                <input asp-for="Genre" class="form-control" />
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="IsAvailable" class="form-label"></label>
+                <select asp-for="IsAvailable" class="form-control">
+                    <option value="true">Disponible</option>
+                    <option value="false">Prestado</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- PORTADA -->
+        <div class="col-md-6">
+            <label class="fw-bold">Portada actual:</label>
+            <br />
+
+            @if (!string.IsNullOrEmpty(Model.CoverImage))
+            {
+                <img src="@Url.Content(Model.CoverImage)" class="img-thumbnail mb-3" width="180" />
+            }
+            else
+            {
+                <p class="text-muted">Sin portada</p>
+            }
+
+            <label class="form-label fw-bold">Cambiar portada</label>
+            <input type="file" name="coverFile" accept="image/*" class="form-control" />
+        </div>
+
     </div>
 
-    <div class="form-group">
-        <label asp-for="Author"></label>
-        <input asp-for="Author" class="form-control" />
-    </div>
-
-    <div class="form-group">
-        <label asp-for="Genre"></label>
-        <input asp-for="Genre" class="form-control" />
-    </div>
-
-    <div class="form-group">
-        <label asp-for="Year"></label>
-        <input asp-for="Year" class="form-control" type="number" />
-    </div>
-
-    <div class="form-group">
-        <label asp-for="Publisher"></label>
-        <input asp-for="Publisher" class="form-control" />
-    </div>
-
-    <div class="form-group">
-        <label asp-for="ISBN"></label>
-        <input asp-for="ISBN" class="form-control" />
-    </div>
-
-    <button type="submit" class="btn btn-primary mt-2">Guardar Cambios</button>
-    <a asp-action="Index" class="btn btn-secondary mt-2">Cancelar</a>
+    <button type="submit" class="btn btn-primary mt-3">Guardar cambios</button>
+    <a asp-action="Index" class="btn btn-secondary mt-3">Cancelar</a>
 </form>
+

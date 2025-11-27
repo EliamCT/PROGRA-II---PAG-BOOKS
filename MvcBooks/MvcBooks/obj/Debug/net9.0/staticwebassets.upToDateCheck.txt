@@ -61,6 +61,7 @@ wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
+wwwroot\covers\a7e17593-2d6b-4736-9b93-5de42c4fae2f.jpg
 C:\Users\eliam\Desktop\PROGRA-II---PAG-BOOKS-main\MvcBooks\MvcBooks\wwwroot\lib\jquery\LICENSE.txt
 C:\Users\eliam\Desktop\PROGRA-II---PAG-BOOKS-main\MvcBooks\MvcBooks\wwwroot\lib\jquery\dist\jquery.slim.min.map
 C:\Users\eliam\Desktop\PROGRA-II---PAG-BOOKS-main\MvcBooks\MvcBooks\wwwroot\lib\jquery\dist\jquery.slim.min.js

@@ -9,23 +9,23 @@ namespace MvcBooks.Models
 
         [Required]
         [Display(Name = "Título")]
-        public string Title { get; set; } = null!;
+        public string Title { get; set; } = string.Empty;
 
         [Required]
         [Display(Name = "Autor")]
-        public string Author { get; set; } = null!;
+        public string Author { get; set; } = string.Empty;
 
         [Display(Name = "Género Literario")]
-        public string Genre { get; set; } = null!;
+        public string Genre { get; set; } = string.Empty;
 
         [Display(Name = "Año de Publicación")]
         public int Year { get; set; }
 
         [Display(Name = "Editorial")]
-        public string Publisher { get; set; } = null!;
+        public string Publisher { get; set; } = string.Empty;
 
         [Display(Name = "ISBN")]
-        public string ISBN { get; set; } = null!;
+        public string ISBN { get; set; } = string.Empty;
 
         [Display(Name = "Disponible")]
         public bool IsAvailable { get; set; } = true;
@@ -36,6 +36,7 @@ namespace MvcBooks.Models
 
         [Display(Name = "Portada")]
         public string? CoverImage { get; set; }
-
     }
 }
+
+

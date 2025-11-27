@@ -29,13 +29,13 @@
 <table class="table table-striped table-hover mt-3">
     <thead class="table-dark">
         <tr>
-            <th>ID</th>
+            <th>Portada</th>
             <th>Título</th>
             <th>Autor</th>
             <th>Año</th>
             <th>Editorial</th>
             <th>ISBN</th>
-            <th>Estado</th>  <!-- NUEVA COLUMNA -->
+            <th>Estado</th>
             <th></th>
         </tr>
     </thead>
@@ -43,14 +43,22 @@
         @foreach (var item in Model)
         {
             <tr>
-                <td>@item.Id</td>
+                <td>
+                    @if (!string.IsNullOrEmpty(item.CoverImage))
+                    {
+                        <img src="@Url.Content(item.CoverImage)" width="60" class="img-thumbnail" />
+                    }
+                    else
+                    {
+                        <span class="text-muted">Sin imagen</span>
+                    }
+                </td>
                 <td>@item.Title</td>
                 <td>@item.Author</td>
                 <td>@item.Year</td>
                 <td>@item.Publisher</td>
                 <td>@item.ISBN</td>
 
-                <!-- ESTADO: DISPONIBLE / PRESTADO -->
                 <td>
                     @if (item.IsAvailable)
                     {
@@ -62,13 +70,11 @@
                     }
                 </td>
 
-                <!-- ACCIONES -->
                 <td>
                     <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-warning btn-sm">Editar</a>
                     <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-info btn-sm">Detalles</a>
                     <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-danger btn-sm">Eliminar</a>
 
-                    <!-- BOTÓN PRESTAR / DEVOLVER -->
                     @if (item.IsAvailable)
                     {
                         <a asp-action="Borrow" asp-route-id="@item.Id"

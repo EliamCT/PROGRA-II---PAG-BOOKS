@@ -654,3 +654,4 @@ C:\Users\eliam\Desktop\PROGRA-II---PAG-BOOKS-main\MvcBooks\MvcBooks\obj\Debug\ne
 C:\Users\eliam\Desktop\PROGRA-II---PAG-BOOKS-main\MvcBooks\MvcBooks\obj\Debug\net9.0\MvcBooks.pdb
 C:\Users\eliam\Desktop\PROGRA-II---PAG-BOOKS-main\MvcBooks\MvcBooks\obj\Debug\net9.0\MvcBooks.genruntimeconfig.cache
 C:\Users\eliam\Desktop\PROGRA-II---PAG-BOOKS-main\MvcBooks\MvcBooks\obj\Debug\net9.0\ref\MvcBooks.dll
+C:\Users\eliam\Desktop\PROGRA-II---PAG-BOOKS-main\MvcBooks\MvcBooks\obj\Debug\net9.0\MvcBooks.sourcelink.json
